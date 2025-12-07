@@ -1,0 +1,19 @@
+source,target,flow
+Solar,Heating,683
+Natural Gas,Manufacturing,720
+Solar,Lighting,759
+Coal,Manufacturing,850
+Wind,Cooling,445
+Hydroelectric,Equipment,520
+Nuclear,Manufacturing,890
+Natural Gas,Heating,675
+Solar,Equipment,380
+Wind,Lighting,290
+Coal,Heating,710
+Hydroelectric,Manufacturing,480
+Nuclear,Heating,560
+Natural Gas,Cooling,340
+Wind,Equipment,265
+Solar,Manufacturing,420
+Coal,Lighting,195
+Hydroelectric,Cooling,310
